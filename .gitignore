@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# 序列帧与输出目录：保留文件夹结构，忽略其中所有内容
+frames/**
+!frames/
+!frames/.gitkeep
+
+webm/**
+!webm/
+!webm/.gitkeep
+
+apng/**
+!apng/
+!apng/.gitkeep
+
+gif/**
+!gif/
+!gif/.gitkeep
